@@ -1,0 +1,8 @@
+__pycache__
+data_files
+state_dicts
+venv
+slurm
+results
+cgan
+autoencoders
